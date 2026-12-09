@@ -11,6 +11,7 @@ void main() {
     init.setTabletop(tabletopGame);
 
     Scanner scanner = new Scanner(System.in);
+    ErrorHandler errorHandler = new ErrorHandler();
     tabletopGame.printStatus();
 
     if (!(tabletopGame.getGameState() instanceof InitialState)) {
@@ -54,19 +55,32 @@ void main() {
                     int infinite = 1;
                     tabletopGame.enterNumber(infinite);
                     break;
-                case "getRange" :
+                case "getRange":
                     System.out.println(tabletopGame.getRange());
                     break;
                 case "setRange":
+
                     System.out.println("Select a minimum");
                     line = scanner.nextLine();
-                    int min = Integer.parseInt(line);
+
+                    int min = 0;
+                    int max = 10;
+
+                    if (errorHandler.checkIfNumber(line, numberRange)) {
+                        min = Integer.parseInt(line);
+                    }
 
                     System.out.println("Select a maximum");
                     line = scanner.nextLine();
-                    int max = Integer.parseInt(line);
 
-                    tabletopGame.setRange(min, max);
+                    if (errorHandler.checkIfNumber(line, numberRange)) {
+                        max = Integer.parseInt(line);
+                    }
+
+                    if (errorHandler.checkIfNumber(line, numberRange)) {
+                        tabletopGame.setRange(min, max);
+                    }
+
                     break;
                 default:
                     System.out.println("That is not a number or command. Try again.");
