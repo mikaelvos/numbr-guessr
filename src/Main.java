@@ -6,7 +6,7 @@ void main() {
 
     InitialState init = new InitialState();
 
-    TabletopGame tabletopGame = new TabletopGame(init);
+    TabletopGame tabletopGame = new TabletopGame(init, 1, 10);
 
     init.setTabletop(tabletopGame);
 

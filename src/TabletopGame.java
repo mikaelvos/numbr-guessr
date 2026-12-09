@@ -7,6 +7,7 @@ public class TabletopGame {
     private int _min;
     private int _max;
 
+
     public TabletopGame(GameState initialState, int min, int max) {
         _currentGameState = initialState;
         Random random = new Random();
@@ -15,6 +16,7 @@ public class TabletopGame {
         // Call nextInt(max - min + 1) and add min to shift into range 5..15
         int randomNumber = random.nextInt(_max - _min + 1) + _min;
         _randomNumber = randomNumber;
+
     }
 
     public void setRange(int min, int max) {
@@ -22,8 +24,10 @@ public class TabletopGame {
         // Call nextInt(max - min + 1) and add min to shift into range 5..15
         int randomNumber = random.nextInt(max - min + 1) + min;
         _randomNumber = randomNumber;
+
         _min = min;
         _max = max;
+
         System.out.println("New range is: " + min + " - " + max);
     }
 

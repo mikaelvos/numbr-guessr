@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Compiled class file
 *.class
 
@@ -23,6 +24,8 @@
 hs_err_pid*
 replay_pid*
 
+=======
+>>>>>>> f801745 (Initial commit)
 ### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
@@ -53,4 +56,8 @@ bin/
 .vscode/
 
 ### Mac OS ###
+<<<<<<< HEAD
 .DS_Store
+=======
+.DS_Store
+>>>>>>> f801745 (Initial commit)
