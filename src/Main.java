@@ -25,7 +25,7 @@ void main() {
         }
 
         String line = scanner.nextLine();
-        String numberRange = "\\d+";
+        String numberRange = "^-[0-9]+|[0-9]+";
 
         if (line.matches(numberRange)) {
             int number = Integer.parseInt(line);
