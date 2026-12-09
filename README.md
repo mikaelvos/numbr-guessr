@@ -4,4 +4,4 @@ A numbers guessing game with the initial intention of replicating blackjack, whi
 
 Please create issues for errors you come across.
 
-The maximum range cannot be bigger than 2^32 (32bit max signed int.)
+The maximum range cannot be bigger than (2^32)/2-1 (32bit max signed int.)
